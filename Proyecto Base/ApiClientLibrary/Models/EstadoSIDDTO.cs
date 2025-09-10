@@ -8,6 +8,6 @@ namespace ApiClientLibrary.Models
 {
     public class EstadoSIDDTO
     {
-        public string Estado { get; set; }
+        public string Estado { get; set; } = string.Empty;
     }
 }

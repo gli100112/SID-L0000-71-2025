@@ -48,5 +48,48 @@ namespace ApiClientLibrary.Services
             var response = await _httpClient.PostAsync("EstadoSID", content);
             return response;
         }
+        public async Task<HttpResponseMessage> RegistrarNormaSID(NormaDTO norma)
+        {
+            var json = JsonSerializer.Serialize(norma);
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("Norma", content);
+            return response;
+        }
+        public async Task<HttpResponseMessage> RegistrarInstrumentoDTO(InstrumentoDTO instrumento)
+        {
+            var json = JsonSerializer.Serialize(instrumento);
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("Instrumento", content);
+            return response;
+        }
+
+        public async Task<HttpResponseMessage> RegistrarPrototipoDTO(PrototipoDTO prototipo)
+        {
+            var json = JsonSerializer.Serialize(prototipo);
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("Prototipo", content);
+            return response;
+        }
+        public async Task<HttpResponseMessage> RegistrarValorReferenciaDTO(ValorReferenciaDTO valorReferencia)
+        {
+            var json = JsonSerializer.Serialize(valorReferencia);
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("ValorReferencia", content);
+            return response;
+        }
+        public async Task<HttpResponseMessage> RegistrarProductoDTO(ProductoDTO producto)
+        {
+            var json = JsonSerializer.Serialize(producto);
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("Producto", content);
+            return response;
+        }
+        public async Task<HttpResponseMessage> RegistrarPruebaDTO(PruebaDTO prueba)
+        {
+            var json = JsonSerializer.Serialize(prueba);
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("Prueba", content);
+            return response;
+        }
     }
 }
